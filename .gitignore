@@ -1,0 +1,25 @@
+# Secrets — never commit
+.streamlit/secrets.toml
+
+# Local pipeline files
+chapters_raw.json
+knowledge_store.json
+book_metadata.json
+vector_store/
+knowledge.db
+knowledge.db-journal
+knowledge.duckdb
+knowledge.duckdb.wal
+test.db
+test.db-journal
+test.duckdb
+test.duckdb.wal
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Uploaded PDFs
+*.pdf
