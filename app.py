@@ -47,7 +47,7 @@ def _get_secret(key: str, default: str = "") -> str:
     return val
 
 
-SUPABASE_URL  = _get_secret("SUPABASE_URL", "https://jssmyavzjalvdsdifxym.supabase.co")
+SUPABASE_URL  = _get_secret("SUPABASE_URL", "https://cdxjojajhexqakhtlnxg.supabase.co")
 SUPABASE_KEY  = _get_secret("SUPABASE_ANON_KEY")
 ANTHROPIC_KEY = _get_secret("ANTHROPIC_API_KEY")
 
